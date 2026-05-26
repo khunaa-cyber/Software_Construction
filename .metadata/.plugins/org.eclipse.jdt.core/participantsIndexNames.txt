@@ -1,0 +1,3 @@
+INDEX VERSION 1.134
+/Users/swana/workspace_lab1/.metadata/.plugins/org.eclipse.jst.jsp.core/jspsearch/2864788430.index
+/frontend-service/src/main/java

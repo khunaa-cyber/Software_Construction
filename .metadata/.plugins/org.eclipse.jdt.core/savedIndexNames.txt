@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+/Users/swana/workspace_lab1/.metadata/.plugins/org.eclipse.jdt.core
+1042118515.index
+1865797976.index
+1083494665.index
+3357221276.index
+2087139972.index
