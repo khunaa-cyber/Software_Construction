@@ -28,4 +28,10 @@ public class BookServiceTest {
         Book book = new Book(1, "Test Book", "Author", 3, 0);
         assertFalse(book.isAvailable());
     }
+
+    @Test
+    public void testBreakTheBuild() {
+        // This test will FAIL on purpose!
+        assertEquals("This should fail", "But it won't match");
+    }
 }
